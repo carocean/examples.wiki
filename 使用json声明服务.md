@@ -49,6 +49,8 @@ public class MyJsonService implements IJsonService {
 }
 
 2. MyJsonService.json文件放在同一目录下：
+
+<pre>
 //默认:isExoteric=false
 {
 	"description": "本服务用于XXX，作者",
@@ -149,3 +151,5 @@ public class MyJsonService implements IJsonService {
     	}
 	]
 }
+
+</pre>
