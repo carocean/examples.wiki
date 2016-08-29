@@ -264,3 +264,78 @@ public class MyWidget extends Widget {
 
 }
 </pre>
+
+7.部署到神经元
+<pre>
+
+CJdeMacBook-Pro:neuron-1.0 carocean$ sh neuron.sh 
+
+0    [main] INFO  cj.studio.ecm.script.JssModule  - 解压到jss模块目录,
+	位置：/Users/carocean/studio/examples/network/neuron-1.0/work/modules/neuron/sinks。
+4    [main] INFO  cj.studio.ecm.script.JssModule  - 解压到jss模块目录,
+	位置：/Users/carocean/studio/examples/network/neuron-1.0/work/modules/neuron/sinks。
+650  [main] WARN  io.netty.channel.DefaultChannelId  - Failed to find the current process ID; using a random value: 8111
+782  [main] INFO  cj.studio.ecm.script.JssModule  - 解压到jss模块目录,
+	位置：/Users/carocean/studio/examples/network/neuron-1.0/plugins/cj.lns.chip.sns.neuron.plugin.basic/work/modules/plugins/broadcaster。
+784  [main] INFO  cj.studio.ecm.script.JssModule  - 解压到jss模块目录,
+	位置：/Users/carocean/studio/examples/network/neuron-1.0/plugins/cj.lns.chip.sns.neuron.plugin.basic/work/modules/plugins/broadcaster。
+943  [main] INFO  cj.studio.ecm.script.JssServiceInstanceFactory  - 发现web芯片website-1.0.0.0，尝试解压
+955  [main] INFO  cj.studio.ecm.script.JssServiceInstanceFactory  - 解压web芯片website-1.0.0.0，到：
+/Users/carocean/studio/examples/network/neuron-1.0/apps/work/site
+957  [main] INFO  cj.studio.ecm.script.JssModule  - 解压到jss模块目录,
+	位置：/Users/carocean/studio/examples/network/neuron-1.0/apps/work/modules/test/your/crop/examples/website/jss。
+958  [main] INFO  cj.studio.ecm.script.JssModule  - 解压到jss模块目录,
+	位置：/Users/carocean/studio/examples/network/neuron-1.0/apps/work/site/jss/ws。
+996  [main] INFO  cj.studio.ecm.script.JssModule  - 解压到jss模块目录,
+	位置：/Users/carocean/studio/examples/network/neuron-1.0/apps/work/modules/test/your/crop/examples/website/jss。
+1027 [main] INFO  cj.studio.ecm.script.JssModule  - 解压到jss模块目录,
+	位置：/Users/carocean/studio/examples/network/neuron-1.0/apps/work/site/jss/http。
+1311 [main] INFO  cj.studio.ecm.net.web.WebSiteGraph  - webSiteGraph[chipName:website]已初始化...
+——————————————使用说明——————————————
+       如不记得命令，可用man命令查询
+__________________________________
+
+ >app
+  app >ls
+    程序集：website
+    	进程号：website
+    	标识：3AD05D29-80AE-440B-AC52-C9D8150F9798
+    	版本：1.0.0.0
+    	公司：cj工作室
+    	产品：your.crop.examples.website
+    	说明：cj工作室出品，演示如何开发web应用
+    	Graph：
+    		接受协议：HTTP/1.1
+    		输入端子：
+    			端子：input	导线
+    				连接到的服务器：
+    					httpSite	
+    		输出端子：
+    			端子：output	导线
+    				连接到的服务器：
+    					httpSite
+    				连接到的群簇：
+    					-
+
+    默认应用是：无
+  app >bye
+ >sc
+  sc >ls
+
+------------服务器信息－－－－－－－－－
+    	服务名:httpSite
+    	地址:localhost
+    	端口:9999
+    	协议:http
+    	状态:listening
+    	属性:
+    		bossThreadCount:1
+    		heartbeatInterval:1000
+    		workThreadCount:0
+
+    	------------------------
+  sc >
+</pre>
+
+8.最后输入：
+http://localhost:9999/website 测试
