@@ -1,5 +1,5 @@
 1.java文件MyJsonService.java
-
+<pre>
 package your.crop.examples.chip2.json;
 
 import java.util.List;
@@ -47,7 +47,7 @@ public class MyJsonService implements IJsonService {
 	}
 
 }
-
+</pre>
 2. MyJsonService.json文件放在同一目录下：
 
 <pre>
